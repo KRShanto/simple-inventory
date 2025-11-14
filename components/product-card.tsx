@@ -89,7 +89,7 @@ export default function ProductCard({ product, onEdit, onDelete }: ProductCardPr
         <div className="flex gap-2">
           <button
             onClick={() => onEdit(product)}
-            className="flex-1 py-2.5 px-3 bg-secondary hover:bg-secondary/90 text-secondary-foreground rounded-lg font-semibold text-sm flex items-center justify-center gap-2 transition-all duration-200 active:scale-95"
+            className="flex-1 py-2 px-3 bg-secondary hover:bg-secondary/90 text-secondary-foreground rounded-lg font-semibold text-sm flex items-center justify-center gap-2 transition-all duration-200 active:scale-95"
           >
             <Edit2 size={16} />
             Edit
@@ -98,7 +98,7 @@ export default function ProductCard({ product, onEdit, onDelete }: ProductCardPr
             onClick={() => {
               if (confirm("Are you sure?")) onDelete(product.id)
             }}
-            className="py-2.5 px-3 bg-destructive/10 hover:bg-destructive/20 text-destructive rounded-lg font-semibold text-sm flex items-center justify-center transition-all duration-200 active:scale-95"
+            className="py-2 px-3 bg-destructive/10 hover:bg-destructive/20 text-destructive rounded-lg font-semibold text-sm flex items-center justify-center transition-all duration-200 active:scale-95"
           >
             <Trash2 size={16} />
           </button>
