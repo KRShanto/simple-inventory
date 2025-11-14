@@ -26,7 +26,7 @@ export default function ProductCard({ product, onEdit, onDelete }: ProductCardPr
   return (
     <div className="bg-card border border-border rounded-xl overflow-hidden shadow-sm hover:shadow-lg hover:border-primary/30 transition-all duration-300 group animate-fade-in h-full flex flex-col">
       {/* Image Container */}
-      <div className="relative h-48 bg-gradient-to-br from-muted to-muted/50 overflow-hidden">
+      <div className="relative h-32 bg-gradient-to-br from-muted to-muted/50 overflow-hidden">
         {product.image ? (
           <img
             src={product.image || "/placeholder.svg"}
@@ -46,15 +46,15 @@ export default function ProductCard({ product, onEdit, onDelete }: ProductCardPr
       </div>
 
       {/* Content */}
-      <div className="p-5 flex-1 flex flex-col">
-        <div className="mb-4 flex-1">
-          <p className="text-xs font-bold text-primary uppercase tracking-widest mb-2">{product.category}</p>
-          <h3 className="text-base font-bold text-foreground line-clamp-2 mb-1">{product.name}</h3>
+      <div className="p-4 flex-1 flex flex-col">
+        <div className="mb-3 flex-1">
+          <p className="text-xs font-bold text-primary uppercase tracking-widest mb-1.5">{product.category}</p>
+          <h3 className="text-sm font-bold text-foreground line-clamp-2 mb-1">{product.name}</h3>
           <p className="text-xs font-medium text-muted-foreground">SKU: {product.sku}</p>
         </div>
 
         {/* Pricing */}
-        <div className="bg-muted/50 rounded-lg p-4 mb-4 space-y-2 border border-border/50">
+        <div className="bg-muted/50 rounded-lg p-3 mb-3 space-y-1.5 border border-border/50">
           <div className="flex justify-between items-center">
             <span className="text-xs font-medium text-muted-foreground">Cost</span>
             <span className="text-sm font-semibold text-foreground">₹{product.costPrice}</span>
@@ -70,18 +70,18 @@ export default function ProductCard({ product, onEdit, onDelete }: ProductCardPr
         </div>
 
         {/* Quantity & Profit */}
-        <div className="flex justify-between items-center mb-5 pb-4 border-b border-border/50">
+        <div className="flex justify-between items-center mb-3 pb-3 border-b border-border/50">
           <div>
             <p className="text-xs font-medium text-muted-foreground">Qty</p>
             <p
-              className={`text-2xl font-bold tracking-tight ${product.quantity === 0 ? "text-destructive" : "text-foreground"}`}
+              className={`text-xl font-bold tracking-tight ${product.quantity === 0 ? "text-destructive" : "text-foreground"}`}
             >
               {product.quantity}
             </p>
           </div>
           <div className="text-right">
             <p className="text-xs font-medium text-muted-foreground">Total Profit</p>
-            <p className="text-xl font-bold text-primary">₹{profit}</p>
+            <p className="text-lg font-bold text-primary">₹{profit}</p>
           </div>
         </div>
 
