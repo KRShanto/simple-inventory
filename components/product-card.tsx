@@ -26,7 +26,7 @@ export default function ProductCard({ product, onEdit, onDelete }: ProductCardPr
   return (
     <div className="bg-card border border-border rounded-xl overflow-hidden shadow-sm hover:shadow-lg hover:border-primary/30 transition-all duration-300 group animate-fade-in h-full flex flex-col">
       {/* Image Container */}
-      <div className="relative h-32 bg-gradient-to-br from-muted to-muted/50 overflow-hidden">
+      <div className="relative h-40 bg-gradient-to-br from-muted to-muted/50 overflow-hidden">
         {product.image ? (
           <img
             src={product.image || "/placeholder.svg"}
