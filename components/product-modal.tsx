@@ -80,7 +80,7 @@ export default function ProductModal({ onClose, onSubmit, initialProduct }: Prod
         className="bg-card rounded-2xl max-w-md w-full max-h-[90vh] overflow-y-auto animate-slide-in border border-border/50 shadow-2xl"
       >
         {/* Header */}
-        <div className="sticky top-0 bg-gradient-to-r from-primary/5 via-card to-card border-b border-border/30 p-6 flex items-center justify-between backdrop-blur-sm">
+        <div className="sticky top-0 z-10 bg-gradient-to-r from-primary/5 via-card to-card border-b border-border/30 p-6 flex items-center justify-between backdrop-blur-sm overflow-hidden">
           <div>
             <h2 className="text-2xl font-bold text-foreground tracking-tight">
               {initialProduct ? "Edit Product" : "Add New Product"}
