@@ -89,13 +89,13 @@ export default function Home() {
           <div className="bg-card rounded-xl p-7 shadow-sm border border-border hover:shadow-md hover:border-primary/20 transition-all duration-300 group">
             <p className="text-muted-foreground text-sm font-bold uppercase tracking-wide">Total Value (Sell)</p>
             <p className="text-4xl font-bold mt-3 text-primary group-hover:scale-110 transition-transform duration-300 inline-block">
-              ₹{stats.totalValue.toLocaleString()}
+              ${stats.totalValue.toLocaleString()}
             </p>
           </div>
           <div className="bg-card rounded-xl p-7 shadow-sm border border-border hover:shadow-md hover:border-accent/20 transition-all duration-300 group">
             <p className="text-muted-foreground text-sm font-bold uppercase tracking-wide">Total Profit</p>
             <p className="text-4xl font-bold mt-3 text-accent group-hover:scale-110 transition-transform duration-300 inline-block">
-              ₹{(stats.totalValue - stats.totalCost).toLocaleString()}
+              ${(stats.totalValue - stats.totalCost).toLocaleString()}
             </p>
           </div>
         </div>

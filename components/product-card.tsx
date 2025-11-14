@@ -57,11 +57,11 @@ export default function ProductCard({ product, onEdit, onDelete }: ProductCardPr
         <div className="bg-muted/50 rounded-lg p-3 mb-3 space-y-1.5 border border-border/50">
           <div className="flex justify-between items-center">
             <span className="text-xs font-medium text-muted-foreground">Cost</span>
-            <span className="text-sm font-semibold text-foreground">₹{product.costPrice}</span>
+            <span className="text-sm font-semibold text-foreground">${product.costPrice}</span>
           </div>
           <div className="flex justify-between items-center">
             <span className="text-xs font-medium text-muted-foreground">Sell</span>
-            <span className="text-sm font-bold text-primary">₹{product.sellPrice}</span>
+            <span className="text-sm font-bold text-primary">${product.sellPrice}</span>
           </div>
           <div className="flex justify-between items-center pt-2 border-t border-border/30">
             <span className="text-xs font-medium text-muted-foreground">Margin</span>
@@ -81,7 +81,7 @@ export default function ProductCard({ product, onEdit, onDelete }: ProductCardPr
           </div>
           <div className="text-right">
             <p className="text-xs font-medium text-muted-foreground">Total Profit</p>
-            <p className="text-lg font-bold text-primary">₹{profit}</p>
+            <p className="text-lg font-bold text-primary">${profit}</p>
           </div>
         </div>
 
